@@ -1,0 +1,12 @@
+renders/
+work/
+*.tar.gz
+*.blend1
+*.wav
+*.mp4
+__pycache__/
+*.pyc
+.env
+.env.*
+.colab-session*
+.DS_Store
